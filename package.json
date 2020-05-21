@@ -1,0 +1,13 @@
+{
+  "name": "sean-davey-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2022 --outfile=js/site.js",
+    "dev": "esbuild src/main.js --bundle --format=esm --outfile=js/site.js --servedir=."
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}

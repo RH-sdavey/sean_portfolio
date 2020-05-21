@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en-GB" class="no-webgl" data-scene="field">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sean Davey, portfolio</title>
+<meta name="description" content="The portfolio of Sean Davey, who leads the technical side of large Azure estates, builds the tools that keep them running, and uses AI every day. From Leeds, living in the Czech Republic.">
+<meta name="theme-color" content="#0b4f57">
+<meta property="og:title" content="Sean Davey, portfolio">
+<meta property="og:description" content="My career, projects and interests. Azure, Python, AI and the teams behind them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rh-sdavey.github.io/sean_portfolio/">
+<meta property="og:image" content="https://rh-sdavey.github.io/sean_portfolio/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/mona-sans-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/brand.css">
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="js/site.js"></script>
+</head>
+<body>
+<a class="pad lit skip" href="#main">Skip to content</a>
+<canvas id="pads" aria-hidden="true"></canvas>
+<div class="veil low" aria-hidden="true"></div>
+<div class="veil high" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="mark" href="#top" aria-label="Sean Davey, back to top"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><g fill="currentColor"><rect width="9" height="9" rx="2.4"/><rect x="11.5" width="9" height="9" rx="2.4"/><rect y="11.5" width="9" height="9" rx="2.4"/><rect x="11.5" y="11.5" width="9" height="9" rx="2.4"/><rect x="23" y="11.5" width="9" height="9" rx="2.4"/><rect y="23" width="9" height="9" rx="2.4"/><rect x="11.5" y="23" width="9" height="9" rx="2.4"/><rect x="23" y="23" width="9" height="9" rx="2.4"/></g><rect x="23" width="9" height="9" rx="2.4" fill="#ffae2b"/></svg><span>Sean Davey</span></a>
+  <nav class="tray" aria-label="Main">
+    <i class="lamp" aria-hidden="true"></i>
+    <a href="#career">Career</a>
+    <a href="#ai">AI</a>
+    <a href="#projects">Projects</a>
+    <a href="#music">Music</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="pad lit" href="https://www.linkedin.com/in/rh-sdavey/"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.91 1.3-1.91 2.63V21h-4V9.75Z" transform="translate(-.5 0)"/></svg>LinkedIn</a>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" data-scene="field">
+    <h1 class="read">Sean Davey</h1>
+    <p class="lead read">I lead the technical side of large Azure estates, build the tools that keep them running, and use AI every day.</p>
+    <p class="why read">This is my portfolio of career, projects and interests.</p>
+    <div class="row">
+      <a class="pad lit" href="#career">See my career</a>
+      <a class="pad quiet" href="#projects">Browse projects</a>
+    </div>
+  </section>
+
+  <section class="career" id="career" data-scene="career" aria-labelledby="career-h">
+    <div class="stick">
+      <div id="labels" aria-hidden="true"></div>
+      <h2 id="career-h">Ten years in IT, five disciplines<span>, and today I use all of them</span><small class="key" aria-hidden="true">The taller the row, the more of my focus it had.</small></h2>
+      <div class="roles">
+        <article class="role read" data-role data-from="2016" data-to="2018" data-lanes="0">
+          <div><h3>Second-level IT Specialist</h3><p class="at">IBM, Brno, 2016 to 2018</p></div>
+          <ul>
+            <li>Patched and hardened around 2,000 Linux, AIX and Solaris servers for a global bank, and owned their sudo configuration.</li>
+            <li>Ran onboarding for the team, and built the training that helped people without a technical background become admins.</li>
+            <li>Wrote Bash and Python automation, and reported on compliance and risk.</li>
+          </ul>
+        </article>
+        <article class="role read" data-role data-from="2018" data-to="2019" data-lanes="0 1 2">
+          <div><h3>Quality Assurance Engineer</h3><p class="at">Red Hat, Brno, 2018 to 2019</p></div>
+          <ul>
+            <li>Tested AMQ Broker, enterprise messaging that runs on OpenShift, and signed off releases.</li>
+            <li>Wrote system and unit tests in Python, and moved the older Java tests across.</li>
+            <li>Earned Red Hat certifications in Linux, OpenShift and Ansible alongside the job.</li>
+          </ul>
+        </article>
+        <article class="role read" data-role data-from="2019" data-to="2020" data-lanes="1 2 3">
+          <div><h3>Scrum Master and Python Developer</h3><p class="at">Tietoevry, Brno, 2019 to 2020</p></div>
+          <ul>
+            <li>Ran Scrum for a development team while shipping features and fixing high-priority issues in the same codebase.</li>
+            <li>Built SDItool, a Python framework for running data-centre clusters: users, firewalls, packages, time sync, backup and restore.</li>
+            <li>Ran release pipelines in Azure DevOps and Jenkins, reviewed code and mentored developers.</li>
+          </ul>
+        </article>
+        <article class="role read" data-role data-from="2020" data-to="2021" data-lanes="1 2 3 4">
+          <div><h3>Lead Scrum Master and Cloud Platform Engineer</h3><p class="at">Tietoevry, Brno, 2020 to 2021</p></div>
+          <ul>
+            <li>Led 10 delivery teams through PI planning and the rest of the SAFe calendar, and coached them on Scrum.</li>
+            <li>Reported progress, velocity and risk to senior leadership.</li>
+            <li>Created a deployment framework for Power Platform, and automated Azure and Microsoft 365 through their APIs.</li>
+          </ul>
+        </article>
+        <article class="role read" data-role data-from="2021" data-to="2025.67" data-lanes="0:2024 1:2025 2 3 4">
+          <div><h3>Product Owner, then Lead Technical Specialist</h3><p class="at">Tietoevry, Olomouc and Ostrava, 2021 to 2025</p></div>
+          <ul>
+            <li>Product owner and cloud platform architect until 2023. Owned the backlog and roadmap, and designed cloud architecture across multi-tenant Azure environments.</li>
+            <li>Lead technical specialist in application operations from 2023, the role that carried over to Vivicta.</li>
+          </ul>
+        </article>
+        <article class="role read" data-role data-from="2025.67" data-to="2026.97" data-lanes="0 1 2 3 4">
+          <div><h3>Application Operations Lead Technical Specialist</h3><p class="at">Vivicta, Ostrava, 2025 to now</p></div>
+          <ul>
+            <li>Technical lead for 1,750 applications. When Vivicta split from Tietoevry in 2025, the role grew to take in all five disciplines at once.</li>
+            <li>Built Application Resource Manager in 2026, one portal for Azure, Entra ID, Intune, Defender, GitHub, Azure DevOps and ServiceNow data.</li>
+            <li>Run Azure DevOps for many large customers, including security and governance, and ship automation through pipelines I design.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="years tray read" role="group" aria-label="Jump to a role">
+        <button type="button" aria-label="IBM, 2016">2016 <span>IBM</span></button>
+        <button type="button" aria-label="Red Hat, 2018">2018 <span>Red Hat</span></button>
+        <button type="button" aria-label="Tietoevry, 2019">2019 <span>Tietoevry</span></button>
+        <button type="button" aria-label="Tietoevry, 2020">2020 <span>Tietoevry</span></button>
+        <button type="button" aria-label="Tietoevry, 2021">2021 <span>Tietoevry</span></button>
+        <button type="button" aria-label="Vivicta, 2025 to now">Now <span>Vivicta</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" data-scene="pipeline">
+    <div class="read">
+      <h2>DevOps is how I ship</h2>
+      <p>I run Azure DevOps organisations for many large customers, including their security and governance. I also set it up for large projects, and for internal teams to build and collaborate in.</p>
+      <p>What I build ships through pipelines I write myself, with tests, approvals and Terraform along the way.</p>
+      <p>At home I run my own Azure tenant and Azure DevOps organisation, where I learn, build and host my own apps.</p>
+      <p class="made">Azure DevOps, YAML pipelines, Terraform, ARM templates, GitHub</p>
+    </div>
+  </section>
+
+  <section class="panel" id="ai" data-scene="hub">
+    <div class="read">
+      <h2>I'm all in on AI</h2>
+      <p>I use AI every day, and integrate it into all aspects of my life. Claude, Copilot and Antigravity are my regular tools, extended with MCP servers and plugins.</p>
+      <p>The skill carries over to any part of IT: operations, testing, development, delivery or cloud.</p>
+      <p class="made">Claude, Copilot, Antigravity, MCP, plugins</p>
+    </div>
+  </section>
+
+  <section class="panel" id="projects" data-scene="dashboard">
+    <div class="read">
+      <h2>Application Resource Manager</h2>
+      <p>Looking after a lot of applications usually means jumping between a lot of tools. This portal gives each application one page with everything that belongs to it: infrastructure, cost, identities, certificates, patching, vulnerabilities, monitoring and tickets.</p>
+      <p>It also works out what needs doing across all of them, and puts it in one prioritised list.</p>
+      <p>I built it in 2026 for my current job, so the site and the code stay private.</p>
+      <p class="made">Python, Flask, PostgreSQL, Microsoft Graph, Azure DevOps, Terraform</p>
+    </div>
+  </section>
+
+  <section class="panel" data-scene="bowl">
+    <div class="read">
+      <h2>Lunch Scraper</h2>
+      <p>What's for lunch near the office? This reads the daily menu from each restaurant's own website, whether it's a web page, a weekly PDF or a photo, and puts them on one page.</p>
+      <p>It checks sites politely, keeps the last good menu when one breaks, and never passes last week's menu off as today's. I've been rebuilding it since my first IT jobs. This is version four.</p>
+      <p class="made">Python, FastAPI, HTMX, Docker</p>
+    </div>
+  </section>
+
+  <section class="panel" data-scene="cloud">
+    <div class="read">
+      <h2>Azure Automation Tool</h2>
+      <p>Microsoft publishes hundreds of ready-made Azure templates, and finding the right one is slow. This gathers the quickstarts into one catalogue you can browse by service.</p>
+      <p class="made">Python, Flask, ARM templates</p>
+    </div>
+  </section>
+
+  <section class="panel" id="music" data-scene="music">
+    <div class="read">
+      <h2>After work, I'm a drum machine</h2>
+      <p>I play guitar, bass, keys, drums and synths, and I've put around 20 albums on Spotify. So the pads had to play too.</p>
+      <p>AI is in my home studio as well. I use Claude to map the whole room visually, and to control the machines in it through automation. It has added a new dimension to the music I make.</p>
+      <p>Sixteen steps across, with melody at the top and the kick drum at the bottom. Press the pads to write your own.</p>
+      <div class="row">
+        <button class="pad lit" id="play" type="button" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-play" d="M7 4.6c0-1 1.1-1.6 2-1.1l11 7.4c.8.5.8 1.7 0 2.2L9 20.5c-.9.5-2-.1-2-1.1V4.6Z"/><rect class="i-stop" x="5" y="5" width="14" height="14" rx="2.5"/></svg><span>Play the beat</span></button>
+        <button class="pad quiet" id="shuffle" type="button">Shuffle it</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="paper" data-scene="paper">
+    <section class="about" id="about">
+      <div>
+        <h2>I came to IT from the kitchen</h2>
+        <p>I'm from Leeds. I spent over ten years in hospitality, including a spell as a chef in a Japanese restaurant in New Zealand, before IBM gave me my first IT job. I didn't know Linux existed. Within months I was securing bank servers.</p>
+        <p>Kitchens teach you to stay calm when everything lands at once, to prepare properly and to look after the people next to you. That has been useful in operations ever since.</p>
+        <p>I've lived in the Czech Republic for over ten years and have permanent residency, a house, a family and a dog who insists on the forest every day. My Czech is conversational and still improving.</p>
+      </div>
+      <img src="assets/img/profile.jpg" width="2048" height="1536" alt="Sean Davey in a dark suit and striped shirt" loading="lazy">
+    </section>
+    <div class="facts">
+      <section>
+        <h2>What I work with</h2>
+        <dl>
+          <div><dt>AI</dt><dd>Claude, Copilot, Antigravity, MCP servers and plugins</dd></div>
+          <div><dt>Azure and Microsoft 365</dt><dd>Graph API, App Service, Entra ID and app registrations, Defender for Cloud, Intune, Power Platform, AKS</dd></div>
+          <div><dt>Software</dt><dd>Python, Flask, FastAPI, React, JavaScript, REST APIs, PowerShell, Bash</dd></div>
+          <div><dt>DevOps</dt><dd>Azure DevOps, YAML pipelines, CI/CD, release approvals, Terraform, ARM templates, Ansible, GitHub, Jenkins, Docker, Kubernetes, OpenShift</dd></div>
+          <div><dt>Testing</dt><dd>Robot Framework, pytest, system and unit testing, release sign-off</dd></div>
+          <div><dt>Leading teams</dt><dd>Scrum, SAFe, product ownership, mentoring, onboarding and training</dd></div>
+        </dl>
+      </section>
+      <section>
+        <h2>Certifications</h2>
+        <ul class="certs">
+          <li><b>Advanced Certified ScrumMaster</b><span>earned 2021</span></li>
+          <li><b>Certified ScrumMaster</b><span>earned 2020</span></li>
+          <li><b>Azure Fundamentals, AZ-900</b></li>
+          <li><b>Red Hat Certified System Administrator</b></li>
+          <li><b>Red Hat OpenShift Administration</b></li>
+          <li><b>Red Hat Ansible Automation</b></li>
+          <li><b>ITIL Foundation</b></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <section class="contact" id="contact" data-scene="ahoj">
+    <h2 class="read">Got something that has to keep running?</h2>
+    <p class="read">LinkedIn is the best place to reach me. Send me a message there and I'll get back to you.</p>
+    <div class="row">
+      <a class="pad lit" href="https://www.linkedin.com/in/rh-sdavey/"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.91 1.3-1.91 2.63V21h-4V9.75Z" transform="translate(-.5 0)"/></svg>Message me on LinkedIn</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>
