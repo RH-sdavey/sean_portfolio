@@ -43,8 +43,8 @@ try {
 
 /* ---------- Scenes follow the scroll ---------- */
 const bars = [5, 8, 6, 10, 9, 12, 13];
-let stage = 0;
-const shapes = { pipeline: () => F.pipeline(reduced ? 4 : stage), dashboard: () => F.dashboard(bars), field: () => F.field, paper: () => F.field, hub: () => F.hub, bowl: () => F.bowl, cloud: () => F.cloud, music: () => F.sequencer(P), ahoj: () => F.ahoj };
+let stage = 0, total = 1;
+const shapes = { pipeline: () => F.pipeline(reduced ? 4 : stage), dashboard: () => F.dashboard(bars), field: () => F.field, paper: () => F.field, hub: () => F.hub, bowl: () => F.bowl, cloud: () => F.cloud, abacus: () => F.abacus(reduced ? 78 : total), music: () => F.sequencer(P), ahoj: () => F.ahoj };
 const sections = $$('main [data-scene]');
 const careerEl = $('#career');
 let sceneTimer = 0;
@@ -119,6 +119,7 @@ function update() {
       bars.push(Math.max(4, Math.min(14, bars.at(-1) + Math.round(Math.random() * 8 - 4)))); bars.shift();
       pads?.setFormation(F.dashboard(bars));
     }, 3000);
+    if (scene === 'abacus' && !reduced) sceneTimer = setInterval(() => { total = total < 100 ? total + 11 : 1; pads?.setFormation(F.abacus(total)); }, 1300);
     if (scene === 'hub' && !reduced) sceneTimer = setInterval(() => pads?.ripple(0, 0, 0.8), 2600);
     if (scene !== 'music' && seq.playing) playMusic();
   }
@@ -126,7 +127,7 @@ function update() {
 
 /* ---------- Menu: one lit pad slides to the section you are in ---------- */
 const nav = $('.tray'), lamp = $('.lamp');
-const navFor = { pipeline: 'career', dashboard: 'projects', career: 'career', hub: 'ai', bowl: 'projects', cloud: 'projects', music: 'music', paper: 'about', ahoj: 'contact' };
+const navFor = { pipeline: 'career', dashboard: 'projects', career: 'career', hub: 'ai', bowl: 'projects', cloud: 'projects', abacus: 'projects', music: 'music', paper: 'about', ahoj: 'contact' };
 function markNav() {
   const link = $(`a[href="#${navFor[scene]}"]`, nav);
   $$('a', nav).forEach((a) => (a === link ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));

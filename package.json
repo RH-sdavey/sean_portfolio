@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2022 --outfile=js/site.js",
-    "dev": "esbuild src/main.js --bundle --format=esm --outfile=js/site.js --servedir=."
+    "dev": "esbuild src/main.js --bundle --format=esm --outfile=js/site.js --servedir=.",
+    "apps": "node copy-apps.js"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",

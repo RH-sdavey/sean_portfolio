@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nim 100</title>
+    <meta
+      name="description"
+      content="Take turns adding 1 to 10. Whoever lands on 100 wins. Play my bots, or watch one teach itself the game."
+    />
+    <meta name="theme-color" content="#2a1240" />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="./assets/index-DGNlWbiT.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D2e3VFYl.css">
+  </head>
+  <body>
+    <header class="bar">
+      <a class="brand" href="./"><img src="./mark.svg" alt="" width="34" height="34" />Nim 100</a>
+      <a class="pad quiet" href="https://rh-sdavey.github.io/sean_portfolio/">Sean's portfolio</a>
+    </header>
+
+    <main>
+      <section class="play" id="play">
+        <div class="words">
+          <h1>First to 100 wins</h1>
+          <p>Take turns adding any number from 1 to 10. Whoever lands exactly on 100 wins.</p>
+
+          <div class="choices">
+            <fieldset>
+              <legend>Play against</legend>
+              <div class="tray">
+                <label><input type="radio" name="opponent" id="opponent-loser" value="loser" />Loser</label>
+                <label
+                  ><input
+                    type="radio"
+                    name="opponent"
+                    id="opponent-winner"
+                    value="winner"
+                    checked
+                  />Winner</label
+                >
+                <label
+                  ><input type="radio" name="opponent" id="opponent-learner" value="learner" />Learner</label
+                >
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Who starts</legend>
+              <div class="tray">
+                <label><input type="radio" name="starts" value="you" checked />You</label>
+                <label><input type="radio" name="starts" value="bot" />The bot</label>
+              </div>
+            </fieldset>
+          </div>
+          <p id="about" class="soft"></p>
+
+          <div class="talk" aria-live="polite">
+            <p id="status"></p>
+            <p id="speech" class="soft"></p>
+          </div>
+          <button id="again" class="pad lit" type="button" hidden>Play again</button>
+        </div>
+
+        <div class="stage">
+          <div id="abacus" class="abacus" role="group" aria-label="The abacus"></div>
+          <p class="legend">
+            <span><i class="bead you"></i>You</span><span><i class="bead bot"></i>The bot</span
+            ><b id="adding"></b><button id="sound" class="plain" type="button">Sound on</button>
+          </p>
+          <div id="keys" class="keys" role="group" aria-label="How many to add"></div>
+        </div>
+      </section>
+
+      <section class="learn" id="learn">
+        <div class="words">
+          <h2>Watch one teach itself</h2>
+          <p>
+            The Learner plays both sides, game after game. After every move it changes its mind a little about
+            the number it landed on, going by the best reply it can see. The only thing it's ever told is that
+            landing on 100 wins.
+          </p>
+        </div>
+
+        <div class="stage">
+          <div
+            id="mind"
+            class="abacus mind"
+            role="img"
+            aria-label="The Learner's opinion of every number from 1 to 100"
+          ></div>
+          <p class="legend">
+            <span><i class="bead good"></i>Good to land on</span><span><i class="bead"></i>Not sure yet</span
+            ><span><i class="bead bad"></i>Bad to land on</span>
+          </p>
+        </div>
+
+        <div class="progress">
+          <dl class="facts">
+            <div>
+              <dt>Games played</dt>
+              <dd id="games">0</dd>
+            </div>
+            <div>
+              <dt>Positions it plays correctly</dt>
+              <dd id="solved"></dd>
+            </div>
+          </dl>
+          <div id="curve" class="curve"></div>
+          <p id="verdict" class="soft"></p>
+          <div class="actions">
+            <button id="practise" class="pad lit" type="button">Let it practise</button>
+            <button id="challenge" class="pad quiet" type="button">Play it now</button>
+            <button id="forget" class="pad quiet" type="button">Forget everything</button>
+          </div>
+          <details>
+            <summary>The curve as numbers</summary>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">After game</th>
+                  <th scope="col">Correct, of 91</th>
+                </tr>
+              </thead>
+              <tbody id="steps"></tbody>
+            </table>
+          </details>
+        </div>
+      </section>
+
+      <section class="trick">
+        <h2>So what's the trick?</h2>
+        <p>If you'd like to find it yourself, stop here and go and beat Winner first.</p>
+        <details>
+          <summary class="pad quiet">Tell me</summary>
+          <p>
+            Whatever your opponent adds, you can always make it up to 11. So count back from 100 in elevens:
+            89, 78, 67, all the way down to 1. Land on any of those and you can land on the next one too,
+            whatever they do. On the abacus they form a diagonal, which is the line the Learner lights up.
+          </p>
+          <p>
+            That means the first player can always win, by opening with 1 and never letting go. My first bot
+            had noticed half of it. It likes 67, 78 and 89 because their digits follow each other, and that's
+            the same diagonal. It just doesn't start caring until 60, which is how you beat it.
+          </p>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        I wrote the first version of this in Python in 2022, for the terminal. Winner and Loser still think
+        the way they did then.
+      </p>
+    </footer>
+  </body>
+</html>

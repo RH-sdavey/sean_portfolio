@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Azure Automation Tool</title>
+  <meta name="description" content="See what an Azure template builds before you deploy it. Every ready-made template Microsoft publishes, as a model you can open, build, check and take away.">
+  <meta name="theme-color" content="#05444c">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/index-FzffDyod.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dxor7Btu.css">
+</head>
+<body>
+  <div id="under" aria-hidden="true"><canvas id="canvas"></canvas></div>
+
+  <div id="library">
+    <header class="top">
+      <a class="name" href="#/">Azure Automation Tool</a>
+      <div class="links">
+        <button class="plain own-button" type="button">Open your own</button>
+        <a class="plain" href="https://rh-sdavey.github.io/sean_portfolio/" aria-label="Sean’s portfolio"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="currentColor"><rect width="9" height="9" rx="2.4"/><rect x="11.5" width="9" height="9" rx="2.4"/><rect y="11.5" width="9" height="9" rx="2.4"/><rect x="11.5" y="11.5" width="9" height="9" rx="2.4"/><rect x="23" y="11.5" width="9" height="9" rx="2.4"/><rect y="23" width="9" height="9" rx="2.4"/><rect x="11.5" y="23" width="9" height="9" rx="2.4"/><rect x="23" y="23" width="9" height="9" rx="2.4"/></g><rect x="23" width="9" height="9" rx="2.4" fill="#ffae2b"/></svg><span>Sean’s portfolio</span></a>
+      </div>
+    </header>
+    <main id="home" tabindex="-1">
+      <div class="ask">
+        <h1>What do you want to build?</h1>
+        <p>Microsoft shares <span id="many">over a thousand</span> ready-made Azure templates. Pick a part to see what’s built with it, or <a href="#/parts/all">look at all of them</a>.</p>
+        <p id="notice" role="alert" hidden>That template isn’t in the library any more, so here’s the start.</p>
+      </div>
+      <nav id="menu" aria-label="Parts of Azure"></nav>
+    </main>
+
+    <main id="collection" hidden>
+      <div class="head">
+        <span id="emblem" aria-hidden="true"></span>
+        <div class="say">
+          <a class="plain" href="#/">Start again</a>
+          <h1 id="family" tabindex="-1"></h1>
+          <p id="chosen" aria-live="polite"></p>
+        </div>
+        <nav id="parts" aria-label="Narrow it down"></nav>
+      </div>
+      <div id="wall"></div>
+    </main>
+    <footer>
+      <p id="status">Checking Microsoft’s GitHub for changes.</p>
+      <p>Made by <a href="https://rh-sdavey.github.io/sean_portfolio/">Sean Davey</a>. The templates are Microsoft’s, from <a href="https://github.com/Azure/azure-quickstart-templates">Azure Quickstart Templates</a> and <a href="https://github.com/Azure/bicep-registry-modules">Azure Verified Modules</a>, shared under the MIT licence. Microsoft didn’t make or check this site.</p>
+    </footer>
+  </div>
+
+  <div id="opened" hidden>
+    <div id="stage" tabindex="0" role="application" aria-label="The model. Drag to move it, scroll to zoom, hold Shift and drag to turn it. Everything in it is also listed beside it."></div>
+    <header id="opened-head">
+      <button id="back" class="plain" type="button">Back</button>
+      <h1 id="title" tabindex="-1"></h1>
+      <p id="about"></p>
+    </header>
+    <p id="loading" role="status" hidden>Reading it from GitHub</p>
+    <div id="trouble" role="alert" hidden><p id="trouble-text"></p></div>
+    <aside id="panel" aria-label="About this template">
+      <div id="tabs" role="tablist">
+        <button id="tab-parts" data-tab="parts" role="tab" type="button" aria-controls="tab-body">Parts</button>
+        <button id="tab-settings" data-tab="settings" role="tab" type="button" aria-controls="tab-body">Settings</button>
+        <button id="tab-checks" data-tab="checks" role="tab" type="button" aria-controls="tab-body">Checks <span id="badge"></span></button>
+        <button id="tab-take" data-tab="take" role="tab" type="button" aria-controls="tab-body">Take it</button>
+      </div>
+      <div id="tab-body" role="tabpanel" tabindex="0"></div>
+    </aside>
+    <div id="play">
+      <button id="build" class="solid" type="button">Watch it build</button>
+      <div class="track">
+        <input id="steps" type="range" min="0" step="0.01" aria-label="Step of the build">
+        <p id="step-text" aria-live="polite"></p>
+      </div>
+      <button id="flat" class="plain" type="button" aria-pressed="false">Flat</button>
+      <button id="fit" class="plain" type="button">Fit</button>
+    </div>
+    <div id="tip" aria-hidden="true"></div>
+  </div>
+
+  <dialog id="own" aria-labelledby="own-title">
+    <form id="own-form">
+      <h2 id="own-title">Open your own template</h2>
+      <p>Paste an ARM template, or drop the file anywhere on the page. It stays in this browser and isn’t sent anywhere. For Bicep, run <code>az bicep build</code> first.</p>
+      <label for="own-text">Template</label>
+      <textarea id="own-text" rows="12" spellcheck="false" autocomplete="off"></textarea>
+      <p id="own-trouble" class="wrong" role="alert"></p>
+      <div class="row"><button class="solid" type="submit">Open it</button><label class="plain file">Choose a file<input id="own-file" type="file" accept=".json,application/json"></label><button id="own-cancel" class="plain" type="button">Close</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

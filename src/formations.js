@@ -153,6 +153,17 @@ export const cloud = picture((g) => {
   g.beginPath(); g.moveTo(27, 9); g.lineTo(18, 22); g.lineTo(24, 22); g.lineTo(21, 33); g.lineTo(32, 18.5); g.lineTo(26, 18.5); g.closePath(); g.fill();
 }, beside);
 
+// An abacus, ten rows of ten. Counted beads slide to the left and light up.
+export const abacus = (total) => picture((g) => {
+  for (let row = 0; row < 10; row++) {
+    const y = 3 + row * 3, counted = Math.max(0, Math.min(10, total - row * 10));
+    for (let n = 0; n < 10; n++) {
+      g.fillStyle = n < counted ? '#fff' : '#4a4a4a';
+      g.fillRect(n < counted ? 1 + n * 4 : 10 + n * 4, y, 3, 2);
+    }
+  }
+}, beside);
+
 // A hub wired to its tools, the way MCP connects a model to real systems.
 export const hub = picture((g) => {
   const nodes = [[4, 4], [23, 2], [42, 4], [4, 27], [23, 29], [42, 27]];
